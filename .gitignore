@@ -1,0 +1,14 @@
+## Unityが作成するフォルダ
+.vs/
+Library/
+Logs/
+obj/
+Temp/
+
+## Visual Studio
+.vsconfig
+
+# UDP通信などをするときに出てくるフォルダ
+Assembly-CSharp.csproj
+UniRx.csproj
+UniRx.Examples.csproj
